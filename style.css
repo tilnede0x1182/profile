@@ -1,12 +1,13 @@
-html, body {
+html,
+body {
 	margin: 0;
 	padding: 0;
 	min-height: 100vh;
-	font-family: 'Open Sans', sans-serif;
+	font-family: "Open Sans", sans-serif;
 }
 
 body {
-	background-image: url('./images/Image Programmation (3).jpg');
+	background-image: url("./images/Image Programmation (3).jpg");
 	background-size: cover;
 	background-position: center;
 	background-repeat: no-repeat;
@@ -15,8 +16,10 @@ body {
 	overflow: hidden;
 }
 
-h1, h2, h3 {
-	font-family: 'Complet', sans-serif;
+h1,
+h2,
+h3 {
+	font-family: "Complet", sans-serif;
 	color: #1f4893;
 	margin: 10px 0;
 }
@@ -54,7 +57,7 @@ a:hover {
 .card {
 	display: block;
 	background-color: #ffffff;
-	border: 1px solid #EAEAEA;
+	border: 1px solid #eaeaea;
 	border-radius: 5px;
 	box-shadow: 0 0 16px rgba(94, 76, 76, 0.1);
 	padding: 20px;
